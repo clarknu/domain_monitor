@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 400px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    
+    h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    
+    #domainList {
+      max-height: 300px;
+      overflow-y: auto;
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin-bottom: 15px;
+      background-color: #f9f9f9;
+    }
+    
+    .domain-item {
+      padding: 5px 0;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .domain-item:last-child {
+      border-bottom: none;
+    }
+    
+    .button-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    
+    button {
+      flex: 1;
+      padding: 8px 12px;
+      background-color: #4285f4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    
+    button:hover {
+      background-color: #3367d6;
+    }
+    
+    button:active {
+      background-color: #2a56c6;
+    }
+    
+    #copyStatus {
+      text-align: center;
+      color: #4CAF50;
+      height: 20px;
+      margin: 5px 0;
+    }
+    
+    #exportStatus {
+      text-align: center;
+      color: #4CAF50;
+      height: 20px;
+      margin: 5px 0;
+    }
+    
+    .empty-message {
+      text-align: center;
+      color: #999;
+      font-style: italic;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>域名监控器</h2>
+  
+  <div class="button-group">
+    <button id="copyAllBtn">批量复制</button>
+    <button id="exportBtn">导出列表</button>
+    <button id="clearBtn">清空列表</button>
+  </div>
+  
+  <div id="copyStatus"></div>
+  <div id="exportStatus"></div>
+  
+  <div id="domainList">
+    <div class="empty-message">暂无监控到的域名</div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

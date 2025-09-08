@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Domain Monitor",
+  "version": "1.0",
+  "description": "监控并记录当前标签页访问的所有域名",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "webNavigation",
+    "webRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Domain Monitor"
+  }
+}
