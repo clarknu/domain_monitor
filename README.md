@@ -31,6 +31,22 @@
    - **导出列表**：将域名保存为txt文件
    - **清空列表**：清空当前标签页的记录
 
+## 部署到GitHub
+
+项目包含部署脚本，可帮助您快速将代码推送到GitHub：
+
+### Windows用户
+```powershell
+# 修改 deploy_to_github.ps1 中的用户名和仓库名
+.\deploy_to_github.ps1
+```
+
+### macOS/Linux用户
+```bash
+# 修改 deploy_to_github.sh 中的用户名和仓库名
+bash deploy_to_github.sh
+```
+
 ## 权限说明
 
 - `activeTab`：访问当前活动标签页信息
@@ -50,7 +66,10 @@ DomainRecord/
 ├── background.js      # 后台服务工作线程
 ├── popup.html         # 弹窗界面
 ├── popup.js           # 弹窗交互逻辑
-└── README.md          # 项目说明文件
+├── README.md          # 项目说明文件
+├── LICENSE            # 许可证文件
+├── deploy_to_github.ps1 # Windows部署脚本
+└── deploy_to_github.sh  # macOS/Linux部署脚本
 ```
 
 ### 核心实现
@@ -66,4 +85,4 @@ DomainRecord/
 
 ## 许可证
 
-[待定]
+[MIT License](LICENSE)
